@@ -81,6 +81,10 @@ Cookbooks and drinks books I own, as of December 2026.
 
 - Jon Thorn, *The Coffee Companion*
 
+### Inspiration
+
+- Bar 1661 (Green Street, Dublin), *We Call This Power*: the bar's cocktail menu
+
 ## To read
 
 Cookbooks recommended to me, chosen for depth: they explain how and why, and are more than collections of recipes.
