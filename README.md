@@ -18,7 +18,6 @@ Looking for something to do with an ingredient? See the [index by ingredient and
 - [Oatmeal Raisin Cookies](/recipes/baking/oatmeal-raisin-cookies.md)
 - [Pie Crust](/recipes/baking/pie-crust.md)
 - [Pizza](/recipes/baking/pizza.md) [Deprecated]
-- [Pumpkin Scones](/recipes/baking/pumpkin-scones.md)
 - [Waffle Cones](/recipes/baking/waffle-cones.md)
 
 ### Cooking 🥔
