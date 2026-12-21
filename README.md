@@ -23,6 +23,7 @@ Looking for something to do with an ingredient? See the [index by ingredient and
 ### Cooking 🥔
 
 - [English Jacket Potatoes](/recipes/cooking/english-jacket-potatoes.md)
+- [Oatmeal Base](/recipes/cooking/oatmeal-base.md)
 
 ### Cocktails 🍹🍸🥃
 
