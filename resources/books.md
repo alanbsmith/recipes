@@ -35,6 +35,11 @@ Cookbooks and drinks books I own, as of December 2026.
 - Rachel Roddy, *An A-Z of Pasta*
 - Antonio Carluccio, *Pasta*
 
+### Italian
+
+- Antonio Carluccio, *Antonio Carluccio: The Collection*
+- Marcella Hazan, *Essentials of Classic Italian Cooking* (30th anniversary edition)
+
 ### Spain and the Mediterranean
 
 - Clifford A. Wright, *A Mediterranean Feast*
