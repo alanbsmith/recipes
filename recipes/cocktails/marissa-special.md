@@ -8,7 +8,7 @@ _Gin, fresh grapefruit juice and rosemary cardamom simple syrup_
 - Prep: not recorded (make the syrup ahead)
 - Total: not recorded
 
-**Servings:** depends on the size of a part
+**Servings:** 1
 
 **Source:** My wife [Marissa's](https://www.instagram.com/marissamsmith/) signature cocktail, and it's amazing.
 
@@ -16,9 +16,9 @@ If you're not a fan of gin, substitute rye whiskey.
 
 ## Ingredients
 
-- 1 part rosemary cardamom simple syrup
-- 2 parts fresh grapefruit juice
-- 3 parts gin
+- 0.5 oz rosemary cardamom simple syrup
+- 1 oz fresh grapefruit juice
+- 1.5 oz gin
 
 ### Rosemary cardamom simple syrup
 

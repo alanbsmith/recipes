@@ -18,8 +18,8 @@ A smash is a member of the julep family (mint, sugar and spirit). They're typica
 
 - 3–4 blackberries
 - 4 mint leaves
-- 15 ml (0.5 oz) simple syrup (2:1)
-- 15 ml (0.5 oz) lime juice
+- 0.5 oz simple syrup (2:1)
+- 0.5 oz lime juice
 - Ginger beer
 
 ## Instructions

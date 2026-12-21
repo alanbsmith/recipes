@@ -15,15 +15,15 @@ _Cucumber-jalapeño-infused tequila, agave and lime_
 ## Ingredients
 
 - 1 lime
-- 15 ml (½ oz) agave
-- 90 ml (3 oz) cucumber-jalapeño-infused tequila
+- 0.5 oz agave
+- 3 oz cucumber-jalapeño-infused tequila
 - Salt for the rim, if desired
 
 ### Cucumber-jalapeño tequila
 
 - ½ cucumber
 - 1 jalapeño
-- 240 ml (1 cup) tequila
+- 8 oz (1 cup) tequila
 
 ## Instructions
 

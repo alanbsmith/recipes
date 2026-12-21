@@ -14,15 +14,13 @@ _Peach-infused bourbon and thyme simple syrup_
 
 ## Ingredients
 
-- 15 ml (½ oz) thyme simple syrup
-- 90 ml (3 oz) peach bourbon
-
-The ratio is 1 part syrup to 6 parts bourbon.
+- 0.5 oz thyme simple syrup
+- 3 oz peach bourbon
 
 ### Peach bourbon
 
 - 2 fresh peaches
-- 475 ml (2 cups) bourbon
+- 16 oz (2 cups) bourbon
 
 ### Thyme simple syrup
 
