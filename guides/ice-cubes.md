@@ -11,19 +11,19 @@ So there's several parts to this question, I'll try to answer these somewhat con
 
 ### Why Large Cubes?
 
-The first reason is that large ice cubes melt more slowly than smaller ones because they have more surface area. These are not ideal for drinks you want to rapidly chill, such as gin & tonics or Moscow mules. They're more suited to whiskey and whiskey cocktails, drinks you want chilled but not over-diluted. You could pre-chill the whiskey and the glass, which is fine until your hand warms up the glass. You could also use whiskey stones, which sound like a good idea, but I've never had them work as well as I'd like. If I want whiskey undiluted, I drink it neat, and if I want it chilled, I make these cubes.
+The first reason is that large ice cubes melt more slowly than smaller ones because they have less surface area for their size. These are not ideal for drinks you want to rapidly chill, such as gin & tonics or Moscow mules. They're more suited to whiskey and whiskey cocktails, drinks you want chilled but not over-diluted. You could pre-chill the whiskey and the glass, which is fine until your hand warms up the glass. You could also use whiskey stones, which sound like a good idea, but I've never had them work as well as I'd like. If I want whiskey undiluted, I drink it neat, and if I want it chilled, I make these cubes.
 
 ### Why Not Use An Ice Mold?
 
-Ice molds are fun, and you can get them in all kinds of shapes. I was using them for a while, and they work really well for creating large cubes or spheres quickly. But they always came out so cloudy, even after purifying the water. They functioned fine, but they didn't have the aesthetic I wanted. While talking to a local bartender a while back, I asked him how him how they made their cubes so clear, and he said that the only way to get really clear ice is to carve it yourself. In my experience he's been absolutely correct. There's probably a way to create a mold that could do it, but I've found carving to be the best route for me.
+Ice molds are fun, and you can get them in all kinds of shapes. I was using them for a while, and they work really well for creating large cubes or spheres quickly. But they always came out so cloudy, even after purifying the water. They functioned fine, but they didn't have the aesthetic I wanted. While talking to a local bartender a while back, I asked him how they made their cubes so clear, and he said that the only way to get really clear ice is to carve it yourself. In my experience he's been absolutely correct. There's probably a way to create a mold that could do it, but I've found carving to be the best route for me.
 
 ### Why Do You Care If Your Ice Is Clear?
 
-It's mostly aesthetic, but how food and drinks are presented matters. You may make a decent Old Fashioned, but you're more likely to enjoy it if it looks appealing. Some people claim that clear ice is more dense and pure and therefore melts more slowly and consistently. I haven't validated those claims, and I assume that while there may be some truth it, it's mostly nonsense and snobbery. I do it because I like carving the cubes, and I like how it looks.
+It's mostly aesthetic, but how food and drinks are presented matters. You may make a decent Old Fashioned, but you're more likely to enjoy it if it looks appealing. Some people claim that clear ice is more dense and pure and therefore melts more slowly and consistently. I haven't validated those claims, and I assume that while there may be some truth to it, it's mostly nonsense and snobbery. I do it because I like carving the cubes, and I like how it looks.
 
 ## Process Overview
 
-This is an _involved_ process that takes a couple days minimum to get a set of cubes. That said, if you make them a batch at a time, you can get 10-12 cubes at once, and they preserve well in the freezer. So you can pretty easily stay ahead of it (as long as you're not drinking six cocktails a night). But before you read too far into this, it might be helpful to know some of tools ahead of time.
+This is an _involved_ process that takes a couple days minimum to get a set of cubes. That said, if you make them a batch at a time, you can get 10-12 cubes at once, and they preserve well in the freezer. So you can pretty easily stay ahead of it (as long as you're not drinking six cocktails a night). But before you read too far into this, it might be helpful to know some of the tools ahead of time.
 
 ### Helpful Tools
 
@@ -40,14 +40,14 @@ This is an _involved_ process that takes a couple days minimum to get a set of c
 
 Here's a quick outline of the steps involved:
 
-* [Purifying]([#purifying)
-* [Freezing]([#freezing)
-* [Shaping & Carving]([#shaping-&-carving)
-* [Storing]([#storing)
+* [Purifying](#purifying)
+* [Freezing](#freezing)
+* [Shaping & Carving](#shaping--carving)
+* [Storing](#storing)
 
 ## Purifying
 
-There are two things main that make ice cloudy: impurities (O² and minerals) and multi-directional freezing. The first step is to remove impurities. If you have a high mineral content in your tap water, you might want to start with purified water. Boiling the water will remove the excess oxygen, but not the minerals.
+There are two main things that make ice cloudy: impurities (O² and minerals) and multi-directional freezing. The first step is to remove impurities. If you have a high mineral content in your tap water, you might want to start with purified water. Boiling the water will remove the excess oxygen, but not the minerals.
 
 I use a 6"x9" cooler. It's nothing fancy, but it's what we had that fits well in our freezer. I can make about 12 cubes that are roughly 2"x2"x2". We'll talk more about size later, but all this to say I usually fill the cooler up anywhere from 2.75-3" full of water. I use a small tape measure to gauge the depth. Keep in mind that you'll lose a little of this in the boiling process, but the ice will expand as it freezes. Filling it up that much gives you some wiggle room. You could fill it up more, but I haven't found an advantage to doing that, and the cubes end up being a bit too large for your glass.
 
@@ -79,13 +79,13 @@ You can wait to remove some of the air pockets after you carve the cubes, but I 
 
 ### Carving
 
-Okay, on to the main show. Carving ice is a lot easier as it warms up. That's another benefit of shaping the ice on the griddle first, but again, this is balancing act. You're going to want to move quickly on this part, which takes practice. Once you have you block in the shape you want, move it back onto your cutting board. I use a large, metal square to measure the block. It also helps keep the ice from sliding off the board.
+Okay, on to the main show. Carving ice is a lot easier as it warms up. That's another benefit of shaping the ice on the griddle first, but again, this is a balancing act. You're going to want to move quickly on this part, which takes practice. Once you have your block in the shape you want, move it back onto your cutting board. I use a large, metal square to measure the block. It also helps keep the ice from sliding off the board.
 
 #### Scoring
 
-I first measure the block and roughly score it horizontally about every 2.25" with a serrated steak knife. You don't need to score it deeply. Ice wants to break in a straight line. scoring gives it a starting point. You'll then place your chef's knife on the score and tap it with a wooden or rubber mallet. A softer mallet helps prevent the ice from fracturing, and it's easier on your knife. That said, you should use a sharp, but cheap knife for this.
+I first measure the block and roughly score it horizontally about every 2.25" with a serrated steak knife. You don't need to score it deeply. Ice wants to break in a straight line. Scoring gives it a starting point. You'll then place your chef's knife on the score and tap it with a wooden or rubber mallet. A softer mallet helps prevent the ice from fracturing, and it's easier on your knife. That said, you should use a sharp, but cheap knife for this.
 
-Once you've separated the block horizontally, score them vertically and repeat the process to make your cubes. You may notice that the ice is warm enough at the this point to cut with the serrated knife alone.
+Once you've separated the block horizontally, score them vertically and repeat the process to make your cubes. You may notice that the ice is warm enough at this point to cut with the serrated knife alone.
 
 ## Storing
 

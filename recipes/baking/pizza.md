@@ -1,37 +1,36 @@
-# Pizza Recipe [Deprecated]
-
-## Deprecated
-
-This recipe is deprecated and needs to be updated.
+# Pizza [Deprecated]
 
 ## Notes
 
-This dough is a same-day recipe. That said, the rising process is ~six hours,
- and proofing is an additional 45 min - 1 hour. So if you'd like to eat at 6pm,
- plan on starting around 10am.
+**This recipe is deprecated and needs to be updated.**
 
-This recipe is best enjoyed with a glass of 🍷 and listening to [The Essential Dean Martin](https://open.spotify.com/album/3bCD76GPTntFdGOT6KXgO3?si=VgVYvviJQBOAQslVoZQsoA)
+**Time**
+- Prep: about 6 hours of rising, then 45 minutes to 1 hour of proofing
+- Cook: 7–10 minutes per pizza
+- Total: about 8 hours. To eat at 6pm, start around 10am.
 
-## Yield
+**Servings:** 2 14" pizzas 🍕🍕
 
-2 14" pizzas 🍕🍕
+**Source:** not recorded
 
-This recipe uses a 70% hydration rate. Feel free to scale it up or down as needed.
+This is a same-day dough at 70% hydration. Feel free to scale it up or down.
+
+It's best enjoyed with a glass of 🍷 and [The Essential Dean Martin](https://open.spotify.com/album/3bCD76GPTntFdGOT6KXgO3?si=VgVYvviJQBOAQslVoZQsoA).
 
 ## Ingredients
 
 ### Dough
 
-* 400g all-purpose flour (~3¼ cups)
-* 280g water at 90-95°F (~1 cup and 2 tbsp)
-* 8g salt (1½ tsp)
-* 0.5g yeast (⅛ tsp)
-* 28g olive oil (2 tbsp)
+* 400 g (~3¼ cups) all-purpose flour
+* 280 g (~1 cup plus 2 tbsp) water at 90–95°F (32–35°C)
+* 8 g (1½ tsp) salt
+* 0.5 g (⅛ tsp) yeast
+* 28 g (2 tbsp) olive oil
 
 ### Toppings
 
-* 15oz can pizza sauce (Muir Glen is great)
-* 16oz bag of shredded mozzarella cheese
+* 425 g (15 oz can) pizza sauce (Muir Glen is great)
+* 454 g (16 oz bag) shredded mozzarella
 * other toppings *(your choice!)*
 
 ### Other Items
@@ -62,7 +61,7 @@ Once your dough has risen:
 
 * On a well-floured surface, divide the dough in two
 * Form each into proofing balls and place in a well-floured bowl
-* Set the oven to 525°F _with your pizza pan inside_
+* Set the oven to 525°F (275°C) _with your pizza pan inside_
 * Lightly flour your parchment paper
 * When your dough has proofed (30-45mins) stretch it evenly about a 14" diameter
   * You'll know your dough has proofed when you can poke it with a well-floured finger and see it slowly come back
@@ -71,6 +70,6 @@ Once your dough has risen:
 * Spread the pizza sauce evenly on the dough, then add cheese, followed by your toppings.
 * Once the oven is at temp, use a baking sheet to slide the pizza and parchment paper on to the pan in the oven.
 * Let the pizza bake for 7-10 minutes. More toppings will take a little longer to cook.
-* When fully cooked, slide the pizza and parchment paper back onto the baking sheet and  place somewhere to rest and cool for a few minutes.
+* When fully cooked, slide the pizza and parchment paper back onto the baking sheet and place somewhere to rest and cool for a few minutes.
 * Close the oven door and wait a few minutes for the oven to reheat. Then repeat the process with the second pizza.
 * Slice and enjoy!

@@ -1,15 +1,22 @@
 # Pie Crust
 
-## Yield
+## Notes
 
-One 9" (~23cm) pie crust — double if you want crust for the base and top
+**Time**
+- Prep: not recorded, plus at least 1 hour of chilling
+- Cook: depends on the pie
+- Total: not recorded
+
+**Servings:** one 9" (23 cm) crust. Double it for a base and top.
+
+**Source:** Mostly from [NYT Cooking](https://cooking.nytimes.com/recipes/448-pie-crust), with my measurement conversions and notes
 
 ## Ingredients
 
-- **1¼ cup (150g)** All-purpose flour
-- **10 tbsp (~142g)** European or European-style butter cold, cut into medium-sized cubes
-- **¼ tsp (0.25g)** Fine sea salt
-- **2-4 tbsp (~30-60g)** Ice water, as needed
+- 150 g (1¼ cups) all-purpose flour
+- 142 g (10 tbsp) European or European-style butter, cold, cut into medium cubes
+- 1.5 g (¼ tsp) fine sea salt
+- 30–60 g (2–4 tbsp) ice water, as needed
 
 ## Instructions
 
@@ -22,9 +29,9 @@ One 9" (~23cm) pie crust — double if you want crust for the base and top
   6. Cover tightly with plastic wrap and chill for an hour or up to two days.
   7. If you're making more than one crust, weigh the dough ball and divide evenly. Keep the other dough balls chilled while working with one.
   8. Roll the dough into a disk on a lightly floured surface. I prefer to roll in one direction, fold into thirds, and flip — lightly adding flour as needed. Keep an eye on [the temperature](#temperature) of the dough as you work it.
-  9. Lay the dough in a pie pan and lightly press the to fit the pan. Chill until you're ready to fill the pie and put it in the oven.
+  9. Lay the dough in a pie pan and lightly press to fit the pan. Chill until you're ready to fill the pie and put it in the oven.
 
-## Notes
+## Tips
 
 Pie dough is pretty straight-forward, but there's a bit of nuance in the process. Below are notes of things I've learned along the way.
 
@@ -40,8 +47,4 @@ Most recipes say to blend the butter until it's in pea-sized pieces, but you rea
 
 ### Mixing
 
-You can either use a food processor or a mix by hand. I prefer to mix by hand to make sure I don't break up the butter too much, and I despise cleaning the food processor. If you're mixing by hand, you'll want to use a dough blender. I like [this one from OXO](https://www.amazon.com/dp/B000QJE48O). If you're using a food processor, pulse lightly and keep an eye on the size of the butter pieces.
-
-## Prior Art
-
-Most of this recipe is pulled directly from [NYT Cooking](https://cooking.nytimes.com/recipes/448-pie-crust). I've added measurement conversions and notes for my own reference.
+You can either use a food processor or mix by hand. I prefer to mix by hand to make sure I don't break up the butter too much, and I despise cleaning the food processor. If you're mixing by hand, you'll want to use a dough blender. I like [this one from OXO](https://www.amazon.com/dp/B000QJE48O). If you're using a food processor, pulse lightly and keep an eye on the size of the butter pieces.
