@@ -3,15 +3,19 @@
 ## Notes
 
 **Time**
-- Prep: not recorded
+- Prep: about 20 minutes (estimate)
 - Cook: 12–15 minutes
-- Total: not recorded
+- Total: about 40 minutes (estimate)
 
 **Servings:** 12 medium scones
 
 **Source:** not recorded
 
 The most important things to remember when making pastries are cold ingredients and dough, a hot oven, and not overworking the dough.
+
+**Filled in (please check)**
+- Times marked (estimate) are mine, not from the original recipe.
+- Not changed, but worth checking: 2½ tsp baking soda with ½ tsp baking powder is a lot of soda for this much flour. The two amounts may be swapped.
 
 ## Ingredients
 

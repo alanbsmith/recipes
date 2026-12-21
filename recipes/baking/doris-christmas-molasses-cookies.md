@@ -3,15 +3,19 @@
 ## Notes
 
 **Time**
-- Prep: not recorded (includes chilling the dough)
+- Prep: about 25 minutes, plus at least 1 hour of chilling (estimate)
 - Cook: 8 minutes per sheet
-- Total: not recorded
+- Total: about 2 hours (estimate)
 
 **Servings:** about 3 dozen
 
 **Source:** My mom, who got it from her mom, Doris
 
 My mom made these when we were kids, and they were always a favorite. These have always been a good source of comfort and nostalgia for me. They're great with hot coffee or tea or cold milk, and they make your house smell like Christmas. 🎄😀
+
+**Filled in (please check)**
+- The 1-hour chill is my suggestion; the original only says to chill the dough.
+- Times marked (estimate) are mine, not from the original recipe.
 
 ## Ingredients
 
@@ -41,7 +45,7 @@ My mom made these when we were kids, and they were always a favorite. These have
 2. Add the sugar, molasses and egg and beat well.
 3. Sift the dry ingredients.
 4. Add to the creamed mixture and mix well.
-5. Chill the dough.
+5. Chill the dough for at least 1 hour.
 6. Make into 1" balls.
 7. Roll in sugar.
 8. Press flat with the bottom of a glass.

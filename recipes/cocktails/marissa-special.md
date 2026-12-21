@@ -5,14 +5,17 @@ _Gin, fresh grapefruit juice and rosemary cardamom simple syrup_
 ## Notes
 
 **Time**
-- Prep: not recorded (make the syrup ahead)
-- Total: not recorded
+- Prep: about 30 minutes for the syrup, then 5 minutes per drink (estimate)
+- Total: about 35 minutes the first time (estimate)
 
 **Servings:** 1
 
 **Source:** My wife [Marissa's](https://www.instagram.com/marissamsmith/) signature cocktail, and it's amazing.
 
 If you're not a fan of gin, substitute rye whiskey.
+
+**Filled in (please check)**
+- Times marked (estimate) are mine, not from the original recipe.
 
 ## Ingredients
 

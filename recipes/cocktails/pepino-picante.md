@@ -5,12 +5,15 @@ _Cucumber-jalapeño-infused tequila, agave and lime_
 ## Notes
 
 **Time**
-- Prep: 12–24 hours to infuse the tequila, so plan ahead
+- Prep: about 15 minutes, plus 12–24 hours to infuse the tequila (estimate), so plan ahead
 - Total: about 1 day
 
 **Servings:** 1
 
 **Source:** not recorded
+
+**Filled in (please check)**
+- Times marked (estimate) are mine, not from the original recipe.
 
 ## Ingredients
 

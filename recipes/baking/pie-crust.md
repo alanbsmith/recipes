@@ -3,13 +3,16 @@
 ## Notes
 
 **Time**
-- Prep: not recorded, plus at least 1 hour of chilling
+- Prep: about 20 minutes, plus at least 1 hour of chilling (estimate)
 - Cook: depends on the pie
-- Total: not recorded
+- Total: about 1½ hours before filling (estimate)
 
 **Servings:** one 9" (23 cm) crust. Double it for a base and top.
 
 **Source:** Mostly from [NYT Cooking](https://cooking.nytimes.com/recipes/448-pie-crust), with my measurement conversions and notes
+
+**Filled in (please check)**
+- Times marked (estimate) are mine, not from the original recipe.
 
 ## Ingredients
 

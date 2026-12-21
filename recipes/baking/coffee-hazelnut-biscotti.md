@@ -3,9 +3,9 @@
 ## Notes
 
 **Time**
-- Prep: not given in the source
+- Prep: about 30 minutes (estimate)
 - Cook: about 60–70 minutes (toasting plus both bakes, added up from the steps)
-- Total: not given in the source. Allow for prep, cooling, and at least 15 minutes between bakes.
+- Total: about 2 to 2¼ hours, including cooling (estimate)
 
 **Servings:** about 22 biscotti
 
@@ -21,6 +21,9 @@
 
 **To check**
 - "1 t. or omit" is handwritten beside the eggs, and it is unclear what it refers to.
+
+**Filled in (please check)**
+- Times marked (estimate) are mine, not from the original recipe.
 
 ## Ingredients
 

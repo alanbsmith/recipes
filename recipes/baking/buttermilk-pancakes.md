@@ -3,9 +3,9 @@
 ## Notes
 
 **Time**
-- Prep: not recorded
-- Cook: not recorded
-- Total: not recorded
+- Prep: about 10 minutes (estimate)
+- Cook: about 20 minutes (estimate)
+- Total: about 35 minutes (estimate)
 
 **Servings:** 8 (5") pancakes
 
@@ -15,7 +15,9 @@ These come out super fluffy, and the batter also works great for waffles. They'r
 
 I make my own buttermilk with whole milk and white vinegar.
 
-**To fill in:** the amounts of baking powder and vinegar.
+**Filled in (please check)**
+- Baking powder (1½ tsp) and vinegar (4 tbsp) come from your own earlier version of this recipe, before the February 2023 simplification. That version also used 1½ tsp baking soda, 3 tbsp sugar, 1¼ tsp salt and 3 tbsp butter; I kept your newer amounts for those.
+- Times marked (estimate) are mine, not from the original recipe.
 
 ## Ingredients
 
@@ -23,13 +25,13 @@ I make my own buttermilk with whole milk and white vinegar.
 
 - 250 g (2 cups) all-purpose flour
 - 2 tbsp sugar
-- Baking powder (amount not recorded)
+- 1½ tsp baking powder
 - 2 tsp baking soda
 - ½ tsp salt
 
 ### Wet
 
-- 454 g (2 cups) buttermilk, or whole milk soured with white vinegar (vinegar amount not recorded)
+- 454 g (2 cups) buttermilk, or 454 g (2 cups) whole milk mixed with 57 g (4 tbsp) distilled white vinegar
 - 2 large eggs
 - 28 g (2 tbsp) unsalted butter, melted
 

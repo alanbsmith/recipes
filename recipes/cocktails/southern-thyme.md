@@ -5,12 +5,15 @@ _Peach-infused bourbon and thyme simple syrup_
 ## Notes
 
 **Time**
-- Prep: 3–5 days to infuse the bourbon, so plan ahead
+- Prep: about 30 minutes for the peaches and syrup, plus 3–5 days to infuse the bourbon (estimate), so plan ahead
 - Total: 3–5 days
 
 **Servings:** 1
 
 **Source:** not recorded
+
+**Filled in (please check)**
+- Times marked (estimate) are mine, not from the original recipe.
 
 ## Ingredients
 

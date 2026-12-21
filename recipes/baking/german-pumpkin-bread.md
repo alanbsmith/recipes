@@ -3,13 +3,16 @@
 ## Notes
 
 **Time**
-- Prep: not recorded
+- Prep: about 15 minutes (estimate)
 - Cook: 45–60 minutes
-- Total: not recorded
+- Total: about 1¼ hours, plus cooling (estimate)
 
 **Servings:** 2 loaves (9×5" loaf pans)
 
 **Source:** Doris Henson
+
+**Filled in (please check)**
+- Times marked (estimate) are mine, not from the original recipe.
 
 ## Ingredients
 

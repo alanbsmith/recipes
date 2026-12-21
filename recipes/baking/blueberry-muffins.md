@@ -3,13 +3,16 @@
 ## Notes
 
 **Time**
-- Prep: not recorded
+- Prep: about 20 minutes (estimate)
 - Cook: 20–30 minutes, depending on altitude
-- Total: not recorded
+- Total: about 45–55 minutes, plus cooling (estimate)
 
 **Servings:** 12 large muffins
 
 **Source:** Adapted from [Marian Burros' blueberry muffin recipe in NYT Cooking](https://cooking.nytimes.com/recipes/2868-jordan-marshs-blueberry-muffins?q=jordan%20marsh)
+
+**Filled in (please check)**
+- Times marked (estimate) are mine, not from the original recipe.
 
 ## Ingredients
 
