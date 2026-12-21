@@ -4,6 +4,8 @@
 
 This is a collection of my recipes, guides and cooking resources. Some recipes are from my family and others are variations on recipes I've learned. They aren't particularly complicated or unique, but they consistently turn out well for me. They live here to share with everyone, and so I can find them. Enjoy! 😀
 
+Looking for something to do with an ingredient? See the [index by ingredient and dish](/INDEX.md).
+
 ## Recipes
 
 ### Baking 🍞🍕🍪🍰🥞
