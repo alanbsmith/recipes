@@ -22,6 +22,10 @@ Cookbooks and drinks books I own, as of December 2026.
 - *The Elements of Pizza*, Ken Forkish
 - *Flour Water Salt Yeast*, Ken Forkish
 
+### Breakfast
+
+- [*Breakfast Comforts*](https://openlibrary.org/works/OL19979308W) (Williams-Sonoma), Rick Rodgers
+
 ### Ice cream
 
 - *The Ciao Bella Book of Gelato & Sorbetto*, F. W. Pearce and Danilo Zecchin
