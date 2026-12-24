@@ -9,7 +9,7 @@
 
 **Servings:** about 1.2 kg (2½ lb) of dough, a single batch. I usually double it.
 
-**Source:** Adapted from [*Breakfast Comforts*](/resources/books.md) (Williams-Sonoma) by Rick Rodgers, with my measurements. I use it for cinnamon rolls.
+**Source:** Adapted from [*Breakfast Comforts*](/resources/books.md) (Williams-Sonoma) by Rick Rodgers, with my measurements. I use it for [cinnamon rolls](/recipes/baking/cinnamon-rolls.md).
 
 **Storage:** After the rise, punch down, cover tightly and refrigerate for up to 12 hours. Punch down again and let it sit at room temperature for 1 hour before using.
 

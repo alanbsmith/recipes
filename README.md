@@ -12,6 +12,7 @@ Looking for something to do with an ingredient? See the [index by ingredient and
 
 - [Blueberry Muffins](/recipes/baking/blueberry-muffins.md)
 - [Buttermilk Pancakes](/recipes/baking/buttermilk-pancakes.md)
+- [Cinnamon Rolls](/recipes/baking/cinnamon-rolls.md)
 - [Coffee-Hazelnut Biscotti](/recipes/baking/coffee-hazelnut-biscotti.md)
 - [Doris' Christmas Molasses Cookies](/recipes/baking/doris-christmas-molasses-cookies.md)
 - [German Pumpkin Bread](/recipes/baking/german-pumpkin-bread.md)
