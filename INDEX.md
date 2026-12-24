@@ -37,8 +37,9 @@ Find a recipe by an ingredient you want to use, or by the kind of dish.
 ## By dish
 
 - Biscotti: [Coffee-Hazelnut Biscotti](recipes/baking/coffee-hazelnut-biscotti.md)
-- Breads: [Doris Henson's German Pumpkin Bread](recipes/baking/german-pumpkin-bread.md)
+- Breads: [Doris Henson's German Pumpkin Bread](recipes/baking/german-pumpkin-bread.md), [Sweet Yeast Dough](recipes/baking/sweet-yeast-dough.md)
 - Breakfast: [Buttermilk Pancakes](recipes/baking/buttermilk-pancakes.md), [Blueberry Muffins](recipes/baking/blueberry-muffins.md), [Oatmeal Base](recipes/cooking/oatmeal-base.md)
+- Cinnamon rolls: [Sweet Yeast Dough](recipes/baking/sweet-yeast-dough.md)
 - Cocktails: [Marissa Special](recipes/cocktails/marissa-special.md), [Pepino Picante](recipes/cocktails/pepino-picante.md), [Southern Thyme](recipes/cocktails/southern-thyme.md)
 - Cookies: [Coffee-Hazelnut Biscotti](recipes/baking/coffee-hazelnut-biscotti.md), [Doris' Christmas Molasses Cookies](recipes/baking/doris-christmas-molasses-cookies.md), [Oatmeal Raisin Cookies](recipes/baking/oatmeal-raisin-cookies.md)
 - Muffins: [Blueberry Muffins](recipes/baking/blueberry-muffins.md)
