@@ -1,0 +1,71 @@
+# Bourbon Butterscotch Pecan Ice Cream
+
+## Notes
+
+**Time**
+- Prep and cook: about 45 minutes (estimate)
+- Chill and churn: 4 hours to overnight, then 20–30 minutes in the machine
+- Freeze: 4–12 hours
+- Total: about 10 hours at the shortest with the chill (estimate)
+
+**Servings:** 1 to 1½ quarts, before adding the pecans
+
+**Source:** Cookbook page for "Bourbon Butterscotch Ice Cream" (it looks like Dana Cree's *Hello, My Name Is Ice Cream*, still to confirm). Toasted butter pecans are my addition.
+
+**Tip:** Cooking the bourbon into the sauce removes some of its alcohol, which would otherwise make the ice cream too soft to scoop. It can be left out.
+
+**Filled in (please check)**
+- Times marked (estimate) are mine.
+- The texture agent options are on a page of the book that isn't copied here.
+- The book does not include pecans. The method for toasting them is a suggestion.
+
+## Ingredients
+
+### Butterscotch
+
+- 10 g (2 tsp) butter
+- 290 g (1½ cups) cream
+- 150 g (¾ cup, tightly packed) dark brown sugar
+- 20 g (2 Tbsp) bourbon
+- 3 g (½ tsp) kosher or sea salt
+
+### Custard
+
+- 380 g (2 cups) milk
+- 50 g (¼ cup) glucose syrup
+- 100 g (about 5 large) egg yolks
+- Texture agent of your choice (see the book)
+
+### Butter pecans
+
+- 120 g pecans
+- 14 g (1 Tbsp) butter
+- Pinch of salt
+
+## Instructions
+
+### Butterscotch
+
+1. Melt the butter in a medium heavy saucepan over medium heat and cook until it sizzles and turns a deep, nutty brown. Don't let it burn.
+2. Add the cream, brown sugar, bourbon and salt. Turn the heat to medium-high and cook, stirring now and then to dissolve the sugar, until it boils.
+3. Pour into a bowl and refrigerate until below 100°F (38°C).
+
+### Custard
+
+4. Fill a large bowl two-thirds full of very icy water and keep it in the refrigerator.
+5. Heat the milk and glucose syrup in a medium heavy saucepan over medium-high heat, whisking now and then so the milk doesn't scorch, until it reaches a full rolling boil. Take it off the heat.
+6. Whisk the yolks in a medium bowl. Slowly whisk in about 120 g (½ cup) of the hot milk, then whisk the yolk mixture back into the pot.
+7. Cook over medium-low heat, scraping the bottom constantly with a rubber spatula, until it starts to thicken or reaches 180°F (82°C).
+8. Immediately pour into a shallow metal or glass bowl, set it in the ice bath and stir now and then until 50°F (10°C) or below.
+9. Take the bowl out of the ice bath and whisk in the chilled butterscotch. Strain through a fine-mesh sieve (optional, but smoother).
+10. Refrigerate for at least 4 hours, preferably overnight. This is optional, but the texture is much better for it.
+
+### Churn and freeze
+
+11. Churn following your machine's instructions until it looks like soft-serve and holds its shape, usually 20–30 minutes.
+12. Fold in the butter pecans, then move to an airtight container right away. Press plastic wrap onto the surface, cover and freeze until firm, 4–12 hours.
+
+### Butter pecans
+
+- Heat the oven to 350°F (175°C). Toss the pecans with the melted butter and salt, spread on a baking sheet and toast until fragrant and a shade darker, 8–10 minutes, stirring halfway. Cool completely, chop roughly and chill.
+- Keep chilled until step 12.
