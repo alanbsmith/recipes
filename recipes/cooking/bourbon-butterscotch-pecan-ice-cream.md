@@ -72,3 +72,19 @@
 
 - Heat the oven to 350°F (175°C). Toss the pecans with the melted butter and salt, spread on a baking sheet and toast until fragrant and a shade darker, 8–10 minutes, stirring halfway. Cool completely, chop roughly and chill.
 - Keep chilled until step 12.
+
+## Leftover egg whites: candied pecans
+
+A separate snack that uses one of the 5 leftover whites. It doesn't replace the butter pecans. Quantities and method are half a batch of [Sally's Baking Addiction candied pecans](https://sallysbakingaddiction.com/homemade-candied-pecans/).
+
+- 330 g (3 cups) unsalted pecan halves
+- 1 egg white, room temperature
+- 15 g (1 Tbsp) water
+- 200 g (1 cup) white sugar
+- 1 tsp cinnamon
+- 1 tsp salt
+
+1. Heat the oven to 300°F (150°C) and line a baking sheet.
+2. Whisk the egg white and water until frothy. Toss the pecans in it to coat.
+3. Mix the sugar, cinnamon and salt, then toss with the pecans.
+4. Spread on the sheet and bake for 45 minutes, stirring every 15 minutes. Cool on the sheet.
