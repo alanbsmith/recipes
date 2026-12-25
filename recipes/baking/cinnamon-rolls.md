@@ -58,3 +58,11 @@
 ## Variations
 
 Before rolling, sprinkle 90 g (½ cup) raisins, dried cranberries, dried cherries or chopped toasted pecans over the filling.
+
+### Swedish style
+
+Like the cardamom buns I had in Sweden: a thin, light glaze instead of the cream cheese icing.
+
+- Optional: add a little ground cardamom (about ½ tsp) to the cinnamon sugar filling.
+- While the rolls bake, simmer 50 g (¼ cup) sugar with 59 g (¼ cup) water for a minute or two, until the sugar dissolves.
+- Brush the syrup over the rolls as soon as they come out of the oven.
