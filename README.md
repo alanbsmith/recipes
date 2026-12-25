@@ -25,6 +25,7 @@ Looking for something to do with an ingredient? See the [index by ingredient and
 ### Cooking 🥔
 
 - [Bourbon Butterscotch Pecan Ice Cream](/recipes/cooking/bourbon-butterscotch-pecan-ice-cream.md)
+- [Brown-Buttered Pecans](/recipes/cooking/brown-buttered-pecans.md)
 - [English Jacket Potatoes](/recipes/cooking/english-jacket-potatoes.md)
 - [Oatmeal Base](/recipes/cooking/oatmeal-base.md)
 
