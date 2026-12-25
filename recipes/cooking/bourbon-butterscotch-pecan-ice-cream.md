@@ -16,7 +16,7 @@
 
 **Filled in (please check)**
 - Times marked (estimate) are mine.
-- The texture agent options are on a page of the book that isn't copied here.
+- How to add the xanthan gum (blended into the cooled base) follows Dana Cree's method as published [here](https://www.splendidtable.org/story/2017/07/17/donut-ice-cream).
 - The book does not include pecans. The method for toasting them is a suggestion.
 
 ## Ingredients
@@ -34,7 +34,7 @@
 - 380 g (2 cups) milk
 - 50 g (¼ cup) glucose syrup
 - 100 g (about 5 large) egg yolks
-- Texture agent of your choice (see the book)
+- 1 g (¼ tsp) xanthan gum (my texture agent)
 
 ### Butter pecans
 
@@ -57,7 +57,7 @@
 6. Whisk the yolks in a medium bowl. Slowly whisk in about 120 g (½ cup) of the hot milk, then whisk the yolk mixture back into the pot.
 7. Cook over medium-low heat, scraping the bottom constantly with a rubber spatula, until it starts to thicken or reaches 180°F (82°C).
 8. Immediately pour into a shallow metal or glass bowl, set it in the ice bath and stir now and then until 50°F (10°C) or below.
-9. Take the bowl out of the ice bath and whisk in the chilled butterscotch. Strain through a fine-mesh sieve (optional, but smoother).
+9. Take the bowl out of the ice bath and pour the custard and chilled butterscotch into a blender. With the blender running on low, sprinkle the xanthan gum slowly into the center of the liquid so it doesn't clump, then blend for about 30 seconds. Don't run it much longer or faster, to avoid whipping the cream. Strain through a fine-mesh sieve (optional, but smoother).
 10. Refrigerate for at least 4 hours, preferably overnight. This is optional, but the texture is much better for it.
 
 ### Churn and freeze
