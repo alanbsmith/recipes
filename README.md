@@ -12,12 +12,14 @@ Looking for something to do with an ingredient? See the [index by ingredient and
 
 - [Blueberry Muffins](/recipes/baking/blueberry-muffins.md)
 - [Buttermilk Pancakes](/recipes/baking/buttermilk-pancakes.md)
+- [Cinnamon Rolls](/recipes/baking/cinnamon-rolls.md)
 - [Coffee-Hazelnut Biscotti](/recipes/baking/coffee-hazelnut-biscotti.md)
 - [Doris' Christmas Molasses Cookies](/recipes/baking/doris-christmas-molasses-cookies.md)
 - [German Pumpkin Bread](/recipes/baking/german-pumpkin-bread.md)
 - [Oatmeal Raisin Cookies](/recipes/baking/oatmeal-raisin-cookies.md)
 - [Pie Crust](/recipes/baking/pie-crust.md)
 - [Pizza](/recipes/baking/pizza.md) [Deprecated]
+- [Sweet Yeast Dough](/recipes/baking/sweet-yeast-dough.md)
 - [Waffle Cones](/recipes/baking/waffle-cones.md)
 
 ### Cooking 🥔
