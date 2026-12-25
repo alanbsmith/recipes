@@ -10,7 +10,7 @@
 
 **Servings:** 1 to 1½ quarts, before adding the pecans
 
-**Source:** Cookbook page for "Bourbon Butterscotch Ice Cream" (it looks like Dana Cree's *Hello, My Name Is Ice Cream*, still to confirm). Toasted butter pecans are my addition.
+**Source:** "Bourbon Butterscotch Ice Cream" from Dana Cree's *[Hello, My Name Is Ice Cream](https://openlibrary.org/works/OL20057648W)*. Toasted butter pecans are my addition.
 
 **Tip:** Cooking the bourbon into the sauce removes some of its alcohol, which would otherwise make the ice cream too soft to scoop. It can be left out.
 
