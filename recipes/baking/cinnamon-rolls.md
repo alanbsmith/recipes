@@ -15,7 +15,6 @@
 **Equipment:** 9×13" (23×33 cm) baking pan, hand mixer.
 
 **Tips**
-- Active dry yeast rises more slowly than instant, so give the dough extra time and go by size (doubled), not the clock.
 - Softened butter is about 65°F (18°C): still cool to the touch, and a finger leaves a dent without sinking in ([Sally's Baking Addiction](https://sallysbakingaddiction.com/room-temperature-butter)).
 
 **Filled in (please check)**
