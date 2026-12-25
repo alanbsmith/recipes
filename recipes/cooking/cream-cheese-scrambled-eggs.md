@@ -2,6 +2,8 @@
 
 ## Notes
 
+**Ratio: 1 Tbsp (15 g) cream cheese per large egg.** Half of an 8 oz block (113 g) is enough for 8 eggs.
+
 **Time**
 - Prep: 5 minutes
 - Cook: about 5 minutes
@@ -10,8 +12,6 @@
 **Servings:** 2
 
 **Source:** Worked out with Claude on a voice chat. The cream cheese ratio matches Georgia Downard's [Cream Cheese and Scallion Scrambled Eggs](https://www.foodnetwork.com/recipes/cream-cheese-and-scallion-scrambled-eggs-recipe-1937378.amp) (Food Network). Adding it at the end is like Heidi Swanson's [Scrambled Eggs with Cream Cheese](https://www.101cookbooks.com/scrambled-eggs-with-cream-cheese/) (101 Cookbooks).
-
-**Scaling:** Use about 15 g (1 Tbsp) cream cheese per large egg. Half of an 8 oz block (113 g) is enough for 8 eggs.
 
 ## Ingredients
 
