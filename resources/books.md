@@ -30,6 +30,7 @@ Cookbooks and drinks books I own, as of December 2026. Titles link to
 ### Ice cream
 
 - *[The Ciao Bella Book of Gelato & Sorbetto](https://openlibrary.org/works/OL15440129W)*, F. W. Pearce and Danilo Zecchin
+- *[Gelupo Gelato](https://openlibrary.org/works/OL25788945W)*, Jacob Kenedy
 - *[Hello, My Name Is Ice Cream](https://openlibrary.org/works/OL20057648W)*, Dana Cree
 - *[The Perfect Scoop](https://openlibrary.org/works/OL5757603W)*, David Lebovitz
 
@@ -51,8 +52,14 @@ Cookbooks and drinks books I own, as of December 2026. Titles link to
 - *[The Food of Spain](https://openlibrary.org/works/OL16643940W)*, Claudia Roden
 - *[A Mediterranean Feast](https://openlibrary.org/works/OL1995532W)*, Clifford A. Wright
 
+### American regional
+
+- *[L.A. Son](https://openlibrary.org/works/OL19970952W)*, Roy Choi
+- *[Real Cajun](https://openlibrary.org/works/OL12049617W)*, Donald Link with Paula Disbrowe
+
 ### Technique and general
 
+- *[America's Test Kitchen Twentieth Anniversary TV Show Cookbook](https://openlibrary.org/works/OL21209437W)*, America's Test Kitchen
 - *[Complete Techniques](https://openlibrary.org/works/OL8928525W)*, Jacques Pépin
 - *[The Food Lab](https://openlibrary.org/works/OL18146664W)*, J. Kenji López-Alt
 - *[The Professional Chef](https://openlibrary.org/works/OL2711902W)* (10th edition), Culinary Institute of America
@@ -61,6 +68,7 @@ Cookbooks and drinks books I own, as of December 2026. Titles link to
 ### Restaurant books
 
 - *[Ad Hoc at Home](https://openlibrary.org/works/OL28366289W)*, Thomas Keller
+- *[Momofuku](https://openlibrary.org/works/OL36037427W)*, David Chang and Peter Meehan
 - *[Rich Table](https://openlibrary.org/works/OL26562457W)*, Evan and Sarah Rich
 
 ### Cocktails and spirits
