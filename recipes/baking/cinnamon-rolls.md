@@ -14,6 +14,9 @@
 
 **Equipment:** 9×13" (23×33 cm) baking pan, hand mixer.
 
+**Tips**
+- Softened butter is about 65°F (18°C): still cool to the touch, and a finger leaves a dent without sinking in ([Sally's Baking Addiction](https://sallysbakingaddiction.com/room-temperature-butter)).
+
 **Filled in (please check)**
 - My note says 1 cup of milk for a double batch of icing, which would be ½ cup here. The book uses ¼ cup, so start there and add more only as needed.
 - The orange zest is from the book; my note doesn't mention it.

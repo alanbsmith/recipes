@@ -13,6 +13,9 @@
 
 **Storage:** After the rise, punch down, cover tightly and refrigerate for up to 12 hours. Punch down again and let it sit at room temperature for 1 hour before using.
 
+**Tips**
+- Active dry yeast rises more slowly than instant, so give the dough extra time and go by size (doubled), not the clock.
+
 **Filled in (please check)**
 - The book uses quick-rise yeast and 780 g flour. These are my measurements instead: active dry yeast and 625 g flour.
 - Warming the milk to lukewarm is an addition, to help the active dry yeast along.
@@ -33,5 +36,5 @@
 1. In a stand mixer bowl, combine the milk, sugar, butter, eggs and yeast.
 2. Add the salt and about 550 g of the flour. Mix with the paddle on medium-low, adding more of the remaining flour as needed, until you have a soft dough that doesn't stick to the bowl.
 3. Switch to the dough hook and knead on medium-low for 6–7 minutes, adding flour if needed, until smooth but still soft. Shape into a ball.
-4. Put the dough in a buttered bowl, turn to coat, and cover tightly. Let rise somewhere warm until doubled, 1½–2 hours. Active dry yeast can be a little slower, so go by size rather than the clock.
+4. Put the dough in a buttered bowl, turn to coat, and cover tightly. Let rise somewhere warm until doubled, 1½–2 hours.
 5. Use right away, or refrigerate (see Storage).
