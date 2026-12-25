@@ -14,6 +14,9 @@
 
 **Tip:** Cooking the bourbon into the sauce removes some of its alcohol, which would otherwise make the ice cream too soft to scoop. It can be left out.
 
+**Changes from the book (already applied below)**
+- White sugar replaces the glucose syrup, same weight.
+
 **Filled in (please check)**
 - Times marked (estimate) are mine.
 - How to add the xanthan gum (blended into the cooled base) follows Dana Cree's method as published [here](https://www.splendidtable.org/story/2017/07/17/donut-ice-cream).
@@ -32,7 +35,7 @@
 ### Custard
 
 - 380 g (2 cups) milk
-- 50 g (¼ cup) glucose syrup
+- 50 g (¼ cup) white sugar
 - 100 g (about 5 large) egg yolks
 - 1 g (¼ tsp) xanthan gum (my texture agent)
 
@@ -53,7 +56,7 @@
 ### Custard
 
 4. Fill a large bowl two-thirds full of very icy water and keep it in the refrigerator.
-5. Heat the milk and glucose syrup in a medium heavy saucepan over medium-high heat, whisking now and then so the milk doesn't scorch, until it reaches a full rolling boil. Take it off the heat.
+5. Heat the milk and white sugar in a medium heavy saucepan over medium-high heat, whisking now and then so the milk doesn't scorch, until it reaches a full rolling boil. Take it off the heat.
 6. Whisk the yolks in a medium bowl. Slowly whisk in about 120 g (½ cup) of the hot milk, then whisk the yolk mixture back into the pot.
 7. Cook over medium-low heat, scraping the bottom constantly with a rubber spatula, until it starts to thicken or reaches 180°F (82°C).
 8. Immediately pour into a shallow metal or glass bowl, set it in the ice bath and stir now and then until 50°F (10°C) or below.
