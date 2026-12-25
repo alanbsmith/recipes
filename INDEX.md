@@ -31,7 +31,7 @@ Find a recipe by an ingredient you want to use, or by the kind of dish.
 - Oats: [Oatmeal Base](recipes/cooking/oatmeal-base.md), [Oatmeal Raisin Cookies](recipes/baking/oatmeal-raisin-cookies.md)
 - Orange: [Cinnamon Rolls](recipes/baking/cinnamon-rolls.md)
 - Peaches: [Southern Thyme](recipes/cocktails/southern-thyme.md)
-- Pecans: [Bourbon Butterscotch Pecan Ice Cream](recipes/cooking/bourbon-butterscotch-pecan-ice-cream.md)
+- Pecans: [Brown-Buttered Pecans](recipes/cooking/brown-buttered-pecans.md), [Bourbon Butterscotch Pecan Ice Cream](recipes/cooking/bourbon-butterscotch-pecan-ice-cream.md)
 - Potatoes: [English Jacket Potatoes](recipes/cooking/english-jacket-potatoes.md)
 - Pumpkin: [Doris Henson's German Pumpkin Bread](recipes/baking/german-pumpkin-bread.md)
 - Raisins: [Oatmeal Raisin Cookies](recipes/baking/oatmeal-raisin-cookies.md)

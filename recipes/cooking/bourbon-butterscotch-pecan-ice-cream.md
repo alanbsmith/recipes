@@ -10,7 +10,7 @@
 
 **Servings:** 1 to 1½ quarts, before adding the pecans
 
-**Source:** "Bourbon Butterscotch Ice Cream" from Dana Cree's *[Hello, My Name Is Ice Cream](https://openlibrary.org/works/OL20057648W)*. Toasted butter pecans are my addition.
+**Source:** "Bourbon Butterscotch Ice Cream" from Dana Cree's *[Hello, My Name Is Ice Cream](https://openlibrary.org/works/OL20057648W)*. Brown-buttered pecans are my addition.
 
 **Tip:** Cooking the bourbon into the sauce removes some of its alcohol, which would otherwise make the ice cream too soft to scoop. It can be left out.
 
@@ -20,7 +20,6 @@
 **Filled in (please check)**
 - Times marked (estimate) are mine.
 - How to add the xanthan gum (blended into the cooled base) follows Dana Cree's method as published [here](https://www.splendidtable.org/story/2017/07/17/donut-ice-cream).
-- The book does not include pecans. The method for toasting them is a suggestion.
 
 ## Ingredients
 
@@ -39,11 +38,9 @@
 - 100 g (about 5 large) egg yolks
 - 1 g (¼ tsp) xanthan gum (my texture agent)
 
-### Butter pecans
+### Mix-in
 
-- 120 g pecans
-- 14 g (1 Tbsp) butter
-- Pinch of salt
+- 1 batch (about 120 g) [Brown-Buttered Pecans](brown-buttered-pecans.md), chilled
 
 ## Instructions
 
@@ -66,16 +63,11 @@
 ### Churn and freeze
 
 11. Churn following your machine's instructions until it looks like soft-serve and holds its shape, usually 20–30 minutes.
-12. Fold in the butter pecans, then move to an airtight container right away. Press plastic wrap onto the surface, cover and freeze until firm, 4–12 hours.
-
-### Butter pecans
-
-- Heat the oven to 350°F (175°C). Toss the pecans with the melted butter and salt, spread on a baking sheet and toast until fragrant and a shade darker, 8–10 minutes, stirring halfway. Cool completely, chop roughly and chill.
-- Keep chilled until step 12.
+12. Fold in the brown-buttered pecans, then move to an airtight container right away. Press plastic wrap onto the surface, cover and freeze until firm, 4–12 hours.
 
 ## Leftover egg whites: candied pecans
 
-A separate snack that uses one of the 5 leftover whites. It doesn't replace the butter pecans. Quantities and method are half a batch of [Sally's Baking Addiction candied pecans](https://sallysbakingaddiction.com/homemade-candied-pecans/).
+A separate snack that uses one of the 5 leftover whites. It doesn't replace the brown-buttered pecans. Quantities and method are half a batch of [Sally's Baking Addiction candied pecans](https://sallysbakingaddiction.com/homemade-candied-pecans/).
 
 - 330 g (3 cups) unsalted pecan halves
 - 1 egg white, room temperature
